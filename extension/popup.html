@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="ui.css" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body class="hunt-mesh">
+    <div class="wrap">
+      <header class="brand">
+        <span class="mark">H</span>
+        <div>
+          <strong>Hunt</strong>
+          <p>Score jobs you already opened. Hunt never logs into LinkedIn.</p>
+        </div>
+      </header>
+
+      <section id="signed-out" class="card hunt-glass">
+        <label>
+          Email
+          <input id="email" type="email" autocomplete="username" placeholder="you@email.com" />
+        </label>
+        <label>
+          Password
+          <input id="password" type="password" autocomplete="current-password" placeholder="••••••••" />
+        </label>
+        <details class="advanced">
+          <summary>Advanced</summary>
+          <label>
+            API
+            <input id="api" value="http://127.0.0.1:8000" />
+          </label>
+        </details>
+        <button id="login" class="primary" type="button">
+          <span class="spin" hidden></span>
+          <span class="label">Sign in to Hunt</span>
+        </button>
+      </section>
+
+      <section id="signed-in" class="card hunt-glass is-hidden">
+        <div class="who">
+          <span id="avatar" class="avatar">H</span>
+          <div>
+            <strong id="who-name">Signed in</strong>
+            <p id="who">Ready to score the page you have open.</p>
+          </div>
+        </div>
+        <button id="open" class="primary" type="button">Open Hunt feed</button>
+        <button id="logout" class="ghost" type="button">Sign out</button>
+      </section>
+
+      <p id="msg" class="msg"></p>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
