@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #0c0d0e;
+  color: #f2f0ea;
+  font-family: Geist, Inter, system-ui, sans-serif;
+}
+
+.mesh {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(255, 69, 0, 0.18), transparent 50%),
+    radial-gradient(900px 500px at 90% 0%, rgba(80, 120, 255, 0.12), transparent 45%),
+    radial-gradient(800px 400px at 50% 100%, rgba(255, 255, 255, 0.05), transparent 50%),
+    #0c0d0e;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-strong {
+  background: rgba(18, 18, 20, 0.72);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
